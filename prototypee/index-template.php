@@ -63,10 +63,7 @@
                     <p class="small-title"><?= $projet['categorie'] ?></p>
                     <h3><?= $projet['titre'] ?></h3>
                     <p><?= $projet['description'] ?></p>
-
-                    <?php if ($projet['lien'] != ''): ?>
-                    <a href="<?= $projet['lien'] ?>">View Project →</a>
-                    <?php endif; ?>
+                    <p><?= htmlspecialchars($projet['titre']) ?></p>
 
                 </article>
 

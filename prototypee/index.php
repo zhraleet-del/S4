@@ -7,7 +7,7 @@ $projets = [
         'categorie' => 'WEB APPLICATION',
         'description' => 'An application designed to help students organize their homework and revision.',
         'image' => 'images/projectidea.png',
-        'lien' => 'exemple2.html'
+        'status' => 'termine'
     ],
 
     [
@@ -15,7 +15,7 @@ $projets = [
         'categorie' => 'WEBSITE',
         'description' => 'A website for sharing articles, ideas and information about web development.',
         'image' => 'images/blog.png',
-        'lien' => '#contact'
+        'status' => 'en cours'
     ]
 ];
 

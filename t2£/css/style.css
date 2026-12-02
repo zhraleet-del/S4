@@ -1,6 +1,3 @@
-
-/* GENERAL */
-
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -8,9 +5,6 @@ body {
     color: #222;
     line-height: 1.6;
 }
-
-
-/* HEADER */
 
 header {
     background-color: white;
@@ -44,9 +38,6 @@ nav a:hover {
     background-color: #e9e8e5;
 }
 
-
-/* HERO SECTION */
-
 .hero {
     background-color: white;
     margin: 40px 6%;
@@ -76,17 +67,11 @@ nav a:hover {
     border-radius: 15px;
 }
 
-
-/* SMALL TITLES */
-
 .small-title {
     color: #888;
     font-size: 12px;
     font-weight: bold;
 }
-
-
-/* BUTTONS */
 
 .button {
     background-color: #333;
@@ -94,9 +79,6 @@ nav a:hover {
     padding: 10px 15px;
     text-decoration: none;
 }
-
-
-/* ABOUT, SKILLS, PROJECTS AND CONTACT */
 
 .about, .skills, .projects, .contact {
     margin: 40px 6%;
@@ -107,28 +89,20 @@ nav a:hover {
     font-size: 35px;
 }
 
-
-/* SKILLS SECTION */
-
 .skills {
     background-color: #e9e8e5;
     border-radius: 15px;
 }
 
-
-/* PROJECTS SECTION */
-
 .project-container {
     display: flex;
     gap: 20px;
-    flex-wrap: wrap;
 }
 
 .project-card {
     background-color: white;
     padding: 15px;
-    width: 45%;
-    box-sizing: border-box;
+    width: 50%;
     border-radius: 15px;
 }
 
@@ -144,9 +118,6 @@ nav a:hover {
     font-weight: bold;
 }
 
-
-/* CONTACT SECTION */
-
 .contact {
     background-color: #333;
     color: white;
@@ -156,9 +127,6 @@ nav a:hover {
 .contact .small-title {
     color: #ccc;
 }
-
-
-/* FOOTER */
 
 footer {
     background-color: #222;
