@@ -46,7 +46,7 @@
         <section class="skills">
             <p class="small-title">02 / WHAT I LEARN</p>
             <h2>My Skills</h2>
-            <p>HTML &nbsp; / &nbsp; CSS &nbsp; / &nbsp; Creativity</p>
+            <p>HTML  / CSS  /  Creativity</p>
         </section>
 
         <section class="projects" id="projects">
