@@ -18,7 +18,11 @@ $projets = [
         'status' => 'en cours'
     ]
 ];
-
+$skills = [
+    "HTML/ ",
+    "CSS/ ",
+    " php"
+];
 require 'index-template.php';
 
 ?>

@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home - My Portfolio</title>
     <link rel="stylesheet" href="css/home.css">
 </head>
+
 <body>
 
     <header>
@@ -28,8 +30,8 @@
                 <h1>Hello, I'm<br>Fatima-Ezzohrae<span>.</span></h1>
                 <h2>Web Development Student</h2>
                 <p>Welcome to my personal portfolio!
-                Here you can discover my work, my skills
-                and the projects I have created.</p>
+                    Here you can discover my work, my skills
+                    and the projects I have created.</p>
                 <a href="#projects" class="button">Explore My Projects →</a>
             </div>
             <img src="images/profile.jpg" alt="My photo">
@@ -39,14 +41,17 @@
             <p class="small-title">01 / GET TO KNOW ME</p>
             <h2>A little bit<br>about myself.</h2>
             <p>I am a student learning web development.
-            I enjoy creating websites, discovering new technologies
-            and improving my skills in HTML and CSS.</p>
+                I enjoy creating websites, discovering new technologies
+                and improving my skills in HTML and CSS.</p>
         </section>
 
         <section class="skills">
             <p class="small-title">02 / WHAT I LEARN</p>
             <h2>My Skills</h2>
-            <p>HTML  / CSS  /  Creativity</p>
+            <?php foreach ($skills as $skill): ?>
+
+                <span class="skill"><?= htmlspecialchars($skill) ?></span>
+            <?php endforeach; ?>
         </section>
 
         <section class="projects" id="projects">
@@ -58,14 +63,14 @@
 
                 <?php foreach ($projets as $projet): ?>
 
-                <article class="project-card">
-                    <img src="<?= $projet['image'] ?>" alt="<?= $projet['titre'] ?>">
-                    <p class="small-title"><?= $projet['categorie'] ?></p>
-                    <h3><?= $projet['titre'] ?></h3>
-                    <p><?= $projet['description'] ?></p>
-                    <p><?= htmlspecialchars($projet['titre']) ?></p>
+                    <article class="project-card">
+                        <img src="<?= $projet['image'] ?>" alt="<?= $projet['titre'] ?>">
+                        <p class="small-title"><?= $projet['categorie'] ?></p>
+                        <h3><?= $projet['titre'] ?></h3>
+                        <p><?= $projet['description'] ?></p>
+                        <p><?= htmlspecialchars($projet['titre']) ?></p>
 
-                </article>
+                    </article>
 
                 <?php endforeach; ?>
 
@@ -76,7 +81,7 @@
             <p class="small-title">04 / SAY HELLO</p>
             <h2>Let's Get<br>In Touch.</h2>
             <p>Thank you for visiting my portfolio.
-            Feel free to contact me for more information.</p>
+                Feel free to contact me for more information.</p>
             <a href="mailto:your-email@example.com" class="button">
                 Contact Me →
             </a>
@@ -88,4 +93,5 @@
     </footer>
 
 </body>
+
 </html>
