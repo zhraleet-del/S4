@@ -6,22 +6,20 @@ $projets = [
         'titre' => 'Study Planner',
         'categorie' => 'WEB APPLICATION',
         'description' => 'An application designed to help students organize their homework and revision.',
-        'image' => 'images/projectidea.png',
-        'status' => 'termine'
+        'image' => 'images/projectidea.png'
     ],
 
     [
         'titre' => 'My Blog',
         'categorie' => 'WEBSITE',
         'description' => 'A website for sharing articles, ideas and information about web development.',
-        'image' => 'images/blog.png',
-        'status' => 'en cours'
+        'image' => 'images/blog.png'
     ]
 ];
 $skills = [
     "HTML/ ",
     "CSS/ ",
-    " php"
+    "Creativity"
 ];
 require 'index-template.php';
 
